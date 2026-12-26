@@ -72,15 +72,6 @@ The resulting model artifacts are used by our separate prediction repository.
 
 ---
 
-## 🔗 Related Repository
-
-The trained models are integrated into our main prediction system.
-
-**Prediction Repository:** [Add your prediction repository URL here]
-
-The prediction repository loads the saved models and combines their outputs to generate Indian gold-price predictions, including the associated confidence-interval analysis.
-
----
 
 ## 🚀 Purpose of This Repository
 

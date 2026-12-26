@@ -81,5 +81,5 @@ The prediction notebook loads the trained models and their required preprocessin
 
 **Project:** Gold Price Forecasting Using Time-Series and Statistical Learning Models
 
-**Repository:** [Gold Price Prediction](https://github.com/asifshereef48)
+
 

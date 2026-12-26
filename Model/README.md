@@ -47,7 +47,7 @@ The scaler is required to transform input data into the same scale used during m
 models/
 │
 ├── nbeats/
-│   ├── trained_model.pth
+│   ├── trained_model.keras
 │   └── scaler.pkl
 │
 ├── lasso/

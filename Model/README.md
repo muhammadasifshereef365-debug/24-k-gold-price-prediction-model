@@ -70,6 +70,28 @@ The prediction notebook loads the trained models and their required preprocessin
 
 ---
 
+## 📊 Model Performance
+
+The following results were obtained during model evaluation. For an intuitive comparison, we report a MAPE-based score calculated as:
+
+\[
+\text{MAPE-based score} = 100 - \text{MAPE}
+\]
+
+| Model | MAPE | MAPE-based Score |
+|---|---:|---:|
+| 🇮🇳 Indian Gold — N-BEATS | 2.062535% | **97.937465%** |
+| 🌍 International Gold — Linear Regression | 0.890940% | **99.109060%** |
+| 💵 USD/INR — Lasso Regression | 0.295201% | **99.704799%** |
+
+### Understanding the Results
+
+- **N-BEATS:** Achieved a MAPE-based score of approximately **97.94%** on the 2026 test period.
+- **Linear Regression:** Achieved approximately **99.11%** on the international gold validation dataset.
+- **Lasso Regression:** Achieved approximately **99.70%** in the USD/INR evaluation.
+
+> **Note:** These percentages are calculated as 100 − MAPE. They are not conventional classification accuracy scores. The models were evaluated on different datasets and splits, so their scores should not be interpreted as a direct head-to-head comparison.
+
 ## 📌 Important Notes
 
 - Each model addresses a different component of the gold-price forecasting problem.

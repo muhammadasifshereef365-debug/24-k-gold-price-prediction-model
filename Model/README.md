@@ -47,14 +47,14 @@ The scaler is required to transform input data into the same scale used during m
 models/
 │
 ├── nbeats/
-│   ├── trained_model.keras
+│   ├── model.keras
 │   └── scaler.pkl
 │
 ├── lasso/
-│   └── gold_price_best_model.pkl
+│   └── dollar_inr_window30.pkl
 │
 ├── regression/
-│   └── international_gold_model.pkl
+│   └── international gold_model_linear_regression_window5.pkl
 │
 └── README.md
 ```

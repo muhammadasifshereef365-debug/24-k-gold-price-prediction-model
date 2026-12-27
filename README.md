@@ -262,8 +262,7 @@ Contains the notebooks and source code used to train and evaluate:
 
 ### 2. Prediction Repository
 
-Contains the trained models, preprocessing artifacts, and prediction notebook.
-
+Contains the trained models
 It loads the trained models and applies the multi-level prediction strategy to estimate the next-day Indian gold price direction.
 
 

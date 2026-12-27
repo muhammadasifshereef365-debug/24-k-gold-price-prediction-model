@@ -68,7 +68,7 @@ The general workflow is:
 5. Evaluate model performance.
 6. Save the trained model and required preprocessing artifacts.
 
-The resulting model artifacts are used by our separate prediction repository.
+The resulting model artifacts are used by our separate repository.
 
 ---
 
@@ -80,7 +80,7 @@ This repository focuses exclusively on **model development, training, and evalua
 It is kept separate from the prediction repository to maintain a modular and reproducible project structure.
 
 - **Training Repository:** Develops, trains, and evaluates the models.
-- **Prediction Repository:** Loads the trained models and performs predictions.
+- **Prediction Repository:** performs predictions.
 
 ---
 

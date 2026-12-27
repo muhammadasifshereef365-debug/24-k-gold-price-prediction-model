@@ -259,7 +259,6 @@ Contains the notebooks and source code used to train and evaluate:
 - International gold Linear Regression model.
 - USD/INR Lasso Regression model.
 
-**Training Repository:** [Add Training Repository URL]
 
 ### 2. Prediction Repository
 
@@ -267,7 +266,6 @@ Contains the trained models, preprocessing artifacts, and prediction notebook.
 
 It loads the trained models and applies the multi-level prediction strategy to estimate the next-day Indian gold price direction.
 
-**Prediction Repository:** [Add Prediction Repository URL]
 
 ---
 
